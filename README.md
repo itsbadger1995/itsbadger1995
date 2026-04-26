@@ -1,16 +1,16 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**itsbadger1995/itsbadger1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **itsbadger1995**, a mobile developer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on personal side projects
+- 🎨 Code is poetry
+
+## Tech
+
+`Actix` `C++` `Tailwind` `Redis`
+
+---
+
+_Refactor often._
